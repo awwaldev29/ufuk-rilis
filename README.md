@@ -30,7 +30,16 @@ Waktu sholat di notch MacBook. Pil kecil di samping notch menghitung mundur ke s
 3. Buka Ufuk. Karena Ufuk belum ditandatangani Apple, macOS akan menolak membukanya. Klik **Selesai** / **Done**.
 4. Buka **Pengaturan Sistem → Privasi & Keamanan**, gulir ke bawah, klik **Tetap Buka** / **Open Anyway** di samping Ufuk, lalu masukkan kata sandi Mac.
 5. Izinkan **lokasi** (atau pilih kota sendiri) dan **notifikasi**.
-6. Pil muncul di samping notch. Arahkan kursor ke notch untuk melihat jadwal lengkap. Klik kanan pil → **Pengaturan…** → nyalakan **Jalankan saat Mac menyala**.
+6. Saat Ufuk bertanya **Jalankan Ufuk saat Mac menyala?**, pilih **Ya, jalankan otomatis** supaya tidak hilang setelah Mac dimulai ulang.
+7. Pil muncul di samping notch. Arahkan kursor ke notch untuk melihat jadwal lengkap. Klik kanan pil untuk membuka **Pengaturan…**
+
+### Memperbarui dari versi lama
+
+Klik kanan pil → **Keluar**, unduh Ufuk.zip terbaru, lalu seret **Ufuk** ke **Applications** dan pilih **Ganti** / **Replace**. Ulangi langkah 3 dan 4 di atas. Pengaturanmu tidak hilang. Ufuk mungkin meminta izin lokasi dan notifikasi lagi.
+
+### Ufuk hilang setelah Mac dimulai ulang?
+
+Buka lagi Ufuk dari Applications, lalu klik kanan pil → **Pengaturan…** → nyalakan **Jalankan saat Mac menyala**.
 
 Menghapus: klik kanan pil → **Keluar**, lalu buang Ufuk dari folder Applications.
 
